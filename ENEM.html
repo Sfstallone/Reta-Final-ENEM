@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reta Final ENEM</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f4f6fc;
+      margin: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #4b6ef5, #6a85ff);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+    nav {
+      background-color: #ffffff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      text-decoration: none;
+      color: #4b6ef5;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #2d45b0;
+    }
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    section h2 {
+      color: #4b6ef5;
+    }
+    .video-list a,
+    .apostila-list a {
+      display: block;
+      background: #e9edff;
+      color: #222;
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 10px 0;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .video-list a:hover,
+    .apostila-list a:hover {
+      background: #cfd8ff;
+    }
+    footer {
+      text-align: center;
+      background-color: #4b6ef5;
+      color: white;
+      padding: 25px;
+      margin-top: 50px;
+    }
+    .contador {
+      background: #fff8dc;
+      border-radius: 8px;
+      padding: 14px 20px;
+      margin-top: 20px;
+      font-weight: bold;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      nav {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Reta Final ENEM</h1>
+    <p>Revisão estratégica para maximizar sua nota nos últimos dias!</p>
+  </header>
+
+  <nav>
+    <a href="#planejamento">Planejamento</a>
+    <a href="#dicas">Dicas Rápidas</a>
+    <a href="#videos">Vídeos Úteis</a>
+    <a href="#apostilas">Apostilas</a>
+  </nav>
+
+  <section id="planejamento">
+    <h2>⏳ Planejamento Express</h2>
+    <p>Use esse cronograma rápido para organizar seus últimos dias antes da prova:</p>
+    <ul>
+      <li><strong>Dia 1:</strong> Redação + Linguagens e Códigos</li>
+      <li><strong>Dia 2:</strong> Matemática + Ciências da Natureza</li>
+      <li><strong>Dia 3:</strong> Ciências Humanas + revisão geral</li>
+      <li><strong>Dia 4:</strong> Simulado rápido + descanso leve</li>
+    </ul>
+    <div class="contador" id="contador">⏰ Carregando contagem…</div>
+  </section>
+
+  <section id="dicas">
+    <h2>💡 Dicas Rápidas de Revisão</h2>
+    <ul>
+      <li>Priorize os **temas mais cobrados** nos últimos exames.</li>
+      <li>Faça revisões curtas (~25-30 min) com pequeno intervalo.</li>
+      <li>Treine sua redação com temas / atualidades.</li>
+      <li>Evite introduzir muitos conteúdos novos — foque no que você já viu.</li>
+      <li>Durma bem, mantenha alimentação leve e rotina equilibrada.</li>
+    </ul>
+  </section>
+
+  <section id="videos">
+    <h2>🎥 Vídeos de Revisão</h2>
+    <p>Clique nos links abaixo para assistir aulas gratuitas e focadas para a reta final:</p>
+    <div class="video-list">
+      <a href="https://www.youtube.com/watch?v=bpk2kkKjHiE" target="_blank">Revisão de Linguagens para o ENEM (ENEM 2023) — Vinícius Oliveira</a>
+      <a href="https://www.youtube.com/watch?v=N4AR7iWAWII" target="_blank">Revisão ENEM 2025: História, Matemática e Sociologia — Aprova Total</a>
+      <a href="https://www.youtube.com/watch?v=example4" target="_blank">Redação Nota 1000: Passo a Passo (em breve)</a>
+    </div>
+  </section>
+
+  <section id="apostilas">
+    <h2>📚 Apostilas e Materiais em PDF</h2>
+    <p>Baixe ou acesse materiais gratuitos para revisar rapidamente:</p>
+    <div class="apostila-list">
+      <a href="https://www.baixelivros.com.br/didatico/apostilas-enem" target="_blank">Apostilas ENEM – várias distribuições gratuitas</a>
+      <a href="https://www.enembulando.com.br/apostilas-gratuitas-para-estudar-para-o-enem" target="_blank">Apostilas Gratuitas para o ENEM – Enembulando</a>
+      <a href="https://noenem.com.br/" target="_blank">NoENEM – Plataforma com vídeos gratuitos e PDFs</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Reta Final ENEM | Feito com 💙 para estudantes que querem vencer</p>
+  </footer>
+
+  <script>
+    // Ajuste da data da prova: ex: 9 de novembro de 2025 às 13h30
+    const dataProva = new Date("Nov 9, 2025 13:30:00").getTime();
+    const contadorEl = document.getElementById("contador");
+    const timer = setInterval(function(){
+      const agora = new Date().getTime();
+      const distancia = dataProva - agora;
+      if(distancia < 0) {
+        clearInterval(timer);
+        contadorEl.innerHTML = "🚀 Boa prova! Você está preparado!";
+      } else {
+        const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+        const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+        contadorEl.innerHTML = `⏰ Faltam ${dias} dias, ${horas} horas e ${minutos} minutos para o ENEM`;
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
